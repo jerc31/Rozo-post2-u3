@@ -196,6 +196,12 @@ body {
   flex-direction: column;
   gap: 0.5rem;
   border-top: 3px solid var(--primary);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
 }
 
 .stat-card__label {
@@ -325,4 +331,16 @@ body {
   content: "› ";
   color: var(--secondary);
   font-weight: 700;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+
+  .content-row {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
 }
